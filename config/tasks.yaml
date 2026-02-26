@@ -1,0 +1,45 @@
+research_company:
+  description: >
+    Research {company_name} thoroughly. Find information about their
+    industry, culture, values, mission, recent news, and why someone
+    would want to work there. Use web search and scrape their website.
+    Current date: {current_date}
+  expected_output: >
+    A structured report covering company name, industry, culture and
+    values, recent news or developments, and key reasons to work there.
+
+tailor_resume:
+  description: >
+    Using the candidate's background below, rewrite and tailor their
+    resume to match the {job_title} role at {company_name}.
+    Focus on keywords from the job description.
+
+    Candidate background: {your_background}
+    Job description: {job_description}
+  expected_output: >
+    A tailored resume with a professional summary, list of matching
+    skills, rewritten experience section, and education section.
+
+
+write_cover_letter:
+  description: >
+    Write a personalized cover letter for {job_title} at {company_name}.
+    Use the company research and tailored resume from previous tasks.
+    Address it to the hiring manager if their name was found.
+    Current date: {current_date}
+  expected_output: >
+    A complete cover letter with opening, body, and closing paragraphs
+    plus the full letter as one string.
+    Save to resources/output/cover_letter.md
+
+prepare_interview_prep:
+  description: >
+    Generate 8-10 likely interview questions for the {job_title} role
+    at {company_name}. Use the job description and company research
+    to make questions specific, not generic.
+
+    Job description: {job_description}
+  expected_output: >
+    A list of 8-10 interview questions, each with a strong tailored
+    answer and explanation of what the interviewer is testing.
+    Save to resources/output/interview_prep.md
